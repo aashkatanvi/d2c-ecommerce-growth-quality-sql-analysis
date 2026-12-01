@@ -1,11 +1,11 @@
--- Ranks customers by total revenue and calculates cumulative revenue contribution.
+-- Ranks customers by merchandise revenue (excluding freight) and calculates cumulative revenue contribution.
 -- Assesses whether revenue is concentrated among few customers or broadly distributed.
 
 
 WITH revenue_per_customer AS
 (
 SELECT
-      SUM(ot.price + ot.freight_value) total_revenue,
+      SUM(ot.price) total_revenue,
       c.customer_unique_id
 FROM olist_project.customers c
 JOIN olist_project.orders o
