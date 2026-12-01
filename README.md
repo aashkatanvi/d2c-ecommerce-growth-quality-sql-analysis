@@ -31,9 +31,9 @@ The analysis primarily uses:
 |---|---|
 | `orders` | Order status and timestamps |
 | `order_items` | Item-level price and freight values |
-| `customers` | Customer-level aggregation |
+| `customers` | Customer-level aggregation and city-level analysis |
 | `products` | Product/category analysis |
-| `geolocation` | City-level analysis |
+
 
 Only delivered orders are included in the core revenue analysis. Revenue is measured using item prices (excluding freight), and all monetary values are reported in Brazilian reais (BRL).
 
@@ -93,7 +93,7 @@ The second page focuses on structural concentration and the business implication
 
 ![Customer & Operational Drivers Dashboard](dashboard/Customer-Operational-Drivers.png)
 
-**Editable Power BI file:** [`D2C-Ecommerce-Growth-Quality.pbix`](dashboard/D2C-Ecommerce-Growth-Quality.pbix)
+**Editable Power BI file:** temporarily unavailable while the dashboard file is being replaced. Both dashboard previews above are current.
 
 ---
 
@@ -117,7 +117,7 @@ São Paulo generates approximately **R$1.86M**, nearly twice Rio de Janeiro at a
 
 - Test second-purchase campaigns and targeted retention initiatives for high-value customers.
 - Use category-level repeat revenue performance to identify stronger retention opportunities.
-- Concentrate expansion efforts on proven high-revenue markets before broad geographic scaling.
+- Concentrate expansion efforts on proven high-revenue markets before broad geographic scaling, subject to further demand and cost validation.
 
 ---
 
