@@ -15,7 +15,7 @@ The analysis evaluates:
 - category-level one-time vs repeat revenue
 - revenue trends over time
 - geographic revenue concentration
-- freight cost pressure as an operational proxy
+- relative freight charges as an operational indicator
 
 ---
 
@@ -35,7 +35,7 @@ The analysis primarily uses:
 | `products` | Product/category analysis |
 | `geolocation` | City-level analysis |
 
-Only delivered orders are included in the core revenue analysis.
+Only delivered orders are included in the core revenue analysis. Revenue is measured using item prices (excluding freight), and all monetary values are reported in Brazilian reais (BRL).
 
 ---
 
@@ -47,12 +47,12 @@ PostgreSQL was used to perform the underlying analysis, including:
 
 - multi-table joins
 - CTE-based query structuring
-- customer segmentation
+- customer segmentation and customer distribution analysis
 - revenue concentration analysis
 - category-level revenue analysis
 - time-series analysis
 - city-level efficiency analysis
-- freight cost analysis
+- relative freight charge analysis
 - window functions for ranking and cumulative revenue
 
 ### Power BI — Visualization Layer
@@ -61,7 +61,7 @@ The SQL outputs were then used to build a two-page executive dashboard focused o
 
 The dashboard communicates:
 
-1. **Growth quality** — revenue trend, order volume, AOV, and one-time vs repeat revenue
+1. **Growth quality** — revenue trend, order volume, overall AOV, and customer share versus revenue share
 2. **Structural drivers** — customer revenue concentration, category dependency, and geographic concentration
 3. **Business implications** — concise findings and recommended actions
 
@@ -75,9 +75,9 @@ The executive overview evaluates whether revenue growth is translating into stro
 
 **Key views:**
 - Monthly revenue trend
-- Revenue by customer type
+- Customer share vs. merchandise revenue share
 - Top categories by revenue and repeat mix
-- Total revenue, orders, AOV, and repeat revenue KPIs
+- Total revenue, delivered orders, overall AOV, and repeat customer share KPIs
 
 ![D2C E-Commerce Growth Quality Dashboard](dashboard/D2C-Ecommerce-Growth-Quality.png)
 
@@ -99,13 +99,13 @@ The second page focuses on structural concentration and the business implication
 
 # 📌 Key Findings
 
-### 1. Revenue is highly concentrated
+### 1. Revenue is concentrated among higher-value customers
 
-The top 20% of customers contribute ~57% of total revenue, indicating meaningful revenue concentration among higher-value customers.
+The top 10% and top 20% of customers contribute approximately 41% and 57% of merchandise revenue, respectively, indicating uneven revenue distribution across the customer base.
 
 ### 2. One-time buyers dominate revenue
 
-Repeat revenue remains a small share of total revenue, with one-time buyers contributing most revenue across the highest-revenue categories, indicating a meaningful retention gap.
+Of 93,358 unique buyers with delivered orders, only 2,801 (3.0%) made multiple purchases during the observation period. These repeat buyers contributed approximately 5.5% of merchandise revenue, while one-time buyers contributed 94.5%. Repeat buyers generated approximately 1.9 times as much merchandise revenue per customer as one-time buyers, supporting a test of second-purchase initiatives. One-time buyers also account for most revenue across the highest-revenue categories.
 
 ### 3. Revenue is geographically concentrated
 
@@ -115,7 +115,7 @@ São Paulo generates approximately **R$1.86M**, nearly twice Rio de Janeiro at a
 
 # 💡 Business Recommendations
 
-- Prioritize second-purchase and retention initiatives for high-value customers.
+- Test second-purchase campaigns and targeted retention initiatives for high-value customers.
 - Use category-level repeat revenue performance to identify stronger retention opportunities.
 - Concentrate expansion efforts on proven high-revenue markets before broad geographic scaling.
 
@@ -126,7 +126,8 @@ São Paulo generates approximately **R$1.86M**, nearly twice Rio de Janeiro at a
 - No product cost or complete operating-cost data is available, so true profit/margin cannot be calculated.
 - No marketing or customer acquisition cost data is available.
 - Customer demographics are not available.
-- Freight percentage can become unstable for very low-revenue, one-order cities; it is therefore treated as an operational pressure proxy rather than a standalone profitability metric.
+- Repeat customer share measures observed multiple purchases within the dataset window, not a fixed-period retention rate. Customers have unequal follow-up time.
+- Freight values represent recorded freight charges, not verified logistics costs. Freight-to-revenue ratios may be unstable in low-volume cities and cannot establish profitability.
 - The Olist dataset represents Brazilian e-commerce and is used as the source context for this D2C case study.
 
 ---
@@ -136,6 +137,7 @@ São Paulo generates approximately **R$1.86M**, nearly twice Rio de Janeiro at a
 ```text
 📁 sql/
    ├── 01_customer_segmentation.sql
+   ├── 01b_customer_distribution.sql
    ├── 02_revenue_concentration.sql
    ├── 03_category_analysis.sql
    ├── 04_city_analysis.sql
@@ -158,7 +160,7 @@ README.md
 - Multi-table joins
 - CTEs
 - Window functions
-- Customer segmentation
+- Customer segmentation and distribution analysis
 - Revenue concentration analysis
 - Category analysis
 - Time-series analysis
