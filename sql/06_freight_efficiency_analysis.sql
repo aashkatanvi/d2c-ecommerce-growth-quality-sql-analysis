@@ -1,5 +1,5 @@
--- Calculates freight cost as a percentage of revenue at city level.
--- Identifies potential logistics pressure and margin compression risk.
+-- Calculates recorded freight charges as a percentage of merchandise revenue at city level.
+-- Compares relative freight burden across cities; actual logistics costs and margins are unavailable.
 
 
 WITH order_level AS
