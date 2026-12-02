@@ -115,7 +115,7 @@ São Paulo generates approximately **R$1.86M**, nearly twice Rio de Janeiro at a
 
 # 💡 Business Recommendations
 
-- Investigate categories and first-time buyer segments with plausible repeat-purchase opportunities; test targeted second-purchase campaigns against a control group, measuring incremental repeat-purchase rates, revenue per customer, and campaign costs.
+- Investigate product categories and first-time buyer segments with plausible second-purchase opportunities. Randomly assign eligible first-time buyers to a targeted second-purchase offer or a no-offer control group, then compare their 90-day repeat-purchase rates and revenue per customer. Evaluate incremental revenue alongside discount and campaign costs before deciding whether to launch more broadly. The 90-day window is a proposed experiment design, not a retention result already measured in this dataset.
 - Use category-level repeat revenue performance to identify stronger retention opportunities.
 - Concentrate expansion efforts on proven high-revenue markets before broad geographic scaling, subject to further demand and cost validation.
 
