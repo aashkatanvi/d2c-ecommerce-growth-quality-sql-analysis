@@ -105,7 +105,7 @@ The top 10% and top 20% of customers contribute approximately 41% and 57% of mer
 
 ### 2. One-time buyers dominate revenue
 
-Of 93,358 unique buyers with delivered orders, only 2,801 (3.0%) made multiple purchases during the observation period. These repeat buyers contributed approximately 5.5% of merchandise revenue, while one-time buyers contributed 94.5%. Repeat buyers generated approximately 1.9 times as much merchandise revenue per customer as one-time buyers, supporting a test of second-purchase initiatives. One-time buyers also account for most revenue across the highest-revenue categories.
+Of 93,358 unique buyers with delivered orders, only 2,801 (3.0%) made multiple purchases during the observation period. These repeat buyers contributed approximately 5.5% of merchandise revenue, while one-time buyers contributed 94.5%. Repeat buyers generated approximately 1.9 times as much total merchandise revenue per buyer as one-time buyers. This partly reflects their greater number of purchases and does not establish higher spending per order or greater profitability. The low observed repeat-purchase share motivates investigating whether targeted second-purchase initiatives could generate incremental revenue. One-time buyers also account for most revenue across the highest-revenue categories.
 
 ### 3. Revenue is geographically concentrated
 
@@ -115,7 +115,7 @@ São Paulo generates approximately **R$1.86M**, nearly twice Rio de Janeiro at a
 
 # 💡 Business Recommendations
 
-- Test second-purchase campaigns and targeted retention initiatives for high-value customers.
+- Investigate categories and first-time buyer segments with plausible repeat-purchase opportunities; test targeted second-purchase campaigns against a control group, measuring incremental repeat-purchase rates, revenue per customer, and campaign costs.
 - Use category-level repeat revenue performance to identify stronger retention opportunities.
 - Concentrate expansion efforts on proven high-revenue markets before broad geographic scaling, subject to further demand and cost validation.
 
