@@ -93,7 +93,7 @@ The second page focuses on structural concentration and the business implication
 
 ![Customer & Operational Drivers Dashboard](dashboard/Customer-Operational-Drivers.png)
 
-**Editable Power BI file:** temporarily unavailable while the dashboard file is being replaced. Both dashboard previews above are current.
+**Editable Power BI file:** [`D2C-Ecommerce-Growth-Quality.pbix`](dashboard/D2C-Ecommerce-Growth-Quality.pbix)
 
 ---
 
