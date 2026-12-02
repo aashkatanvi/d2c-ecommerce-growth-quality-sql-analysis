@@ -105,7 +105,7 @@ The top 10% and top 20% of customers contribute approximately 41% and 57% of mer
 
 ### 2. One-time buyers dominate revenue
 
-Of 93,358 unique buyers with delivered orders, only 2,801 (3.0%) made multiple purchases during the observation period. These repeat buyers contributed approximately 5.5% of merchandise revenue, while one-time buyers contributed 94.5%. Repeat buyers generated approximately 1.9 times as much total merchandise revenue per buyer as one-time buyers. This partly reflects their greater number of purchases and does not establish higher spending per order or greater profitability. The low observed repeat-purchase share motivates investigating whether targeted second-purchase initiatives could generate incremental revenue. One-time buyers also account for most revenue across the highest-revenue categories.
+Among 93,358 unique buyers with delivered orders, 2,801 (3.0%) placed more than one order during the observed period; the remaining 90,557 (97.0%) placed one order each. Repeat buyers accounted for approximately 5.5% of merchandise revenue, compared with 94.5% from one-time buyers. Although total revenue per repeat buyer was approximately 1.9 times that per one-time buyer, this comparison includes the effect of repeat buyers placing more orders by definition; it does not demonstrate higher spending per order or greater profitability. The low observed repeat-purchase share warrants investigating potential second-purchase opportunities, accounting for differences in customers' time available to return. One-time buyers also account for most revenue across the highest-revenue categories.
 
 ### 3. Revenue is geographically concentrated
 
